@@ -2481,7 +2481,7 @@ function SoilMoisturePhoto({ farm, text }) {
 }
 
 function Assistant({ language, farm, decision, text, demoMode = false }) { 
-   const [messages,setMessages] = usestate([
+   const [messages,setMessages] = useState([
     {
       role: "assistant",
       content:
